@@ -139,16 +139,4 @@ Performed advanced analytical queries:
 This project demonstrates a complete **data analytics lifecycle**, combining Python and SQL to extract meaningful business insights from raw e-commerce data.  
 The analysis showcases **strong analytical thinking, technical proficiency, and business communication skills**, making it suitable for real-world analytics roles and portfolio presentation.
 
-
----
-
-### 🔑 Notes
-- **`notebooks/`** → All Python/Colab notebooks for cleaning, EDA, and KPI engineering.  
-- **`sql/`** → SQL scripts for structured analysis.  
-- **`dashboards/`** → Power BI dashboard in both `.pbix` and `.pdf` formats.  
-- **`docs/`** → Contains the single **report.md** file (your polished analytics report).  
-- **`README.md`** → Provides a concise overview of the project for GitHub visitors.  
-
----
-
 ---
